@@ -72,8 +72,7 @@ Compared performance of multiple models
 
 🚀 How to Run
 1️⃣ Clone this repository
-git clone https://github.com/your-username/flight-price-prediction.git
-cd flight-price-prediction
+git clone https://github.com/PunithReddyB/Flight-Price-Prediction.git
 
 2️⃣ Install dependencies
 pip install -r requirements.txt
